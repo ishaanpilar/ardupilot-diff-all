@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ArduPilot diff all</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main>
+  <header>
+    <h1>ArduPilot diff all</h1>
+    <p class="subtitle">See only the settings you've changed on your drone, plane, rover, or sub -- not a 1,500-line file of mostly-default values.</p>
+  </header>
+
+  <section id="drop-zone" class="drop-zone">
+    <input type="file" id="file-input" accept=".param,.parm,.txt" hidden>
+    <p><strong>Drop your parameter file here</strong> (the one you'd save from Mission Planner or QGroundControl), or click to choose one.</p>
+    <p class="hint">Nothing is uploaded -- your file stays in your browser the whole time.</p>
+  </section>
+
+  <section id="controls" class="controls" hidden>
+    <label>
+      Vehicle
+      <select id="vehicle-select"></select>
+    </label>
+    <span id="snapshot-info" class="snapshot-info"></span>
+    <button id="download-csv" type="button" hidden>Download CSV</button>
+    <button id="reset" type="button">Start over</button>
+  </section>
+
+  <section id="results"></section>
+
+  <footer>
+    <p>
+      The "default" values here come from a real ArduPilot flight controller build, so they
+      should match stock firmware closely. They're a best-effort match, though -- your exact
+      board or airframe may ship with a few different defaults than what's shown here.
+    </p>
+  </footer>
+</main>
+
+<script src="defaults.js"></script>
+<script src="app.js"></script>
+</body>
+</html>

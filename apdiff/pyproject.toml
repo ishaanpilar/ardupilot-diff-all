@@ -1,0 +1,22 @@
+[project]
+name = "apdiff"
+version = "0.1.0"
+description = "Diff an ArduPilot parameter file or dataflash log against firmware defaults."
+requires-python = ">=3.9"
+dependencies = [
+    "click>=8.1",
+    "pymavlink>=2.4.40",
+]
+
+[project.scripts]
+apdiff = "apdiff.cli:main"
+
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools.packages.find]
+include = ["apdiff*"]
+
+[tool.setuptools.package-data]
+apdiff = ["data/defaults/*.json", "data/defaults/index.json"]

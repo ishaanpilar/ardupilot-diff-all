@@ -1,0 +1,5 @@
+apdiff/.venv/
+apdiff/__pycache__/
+apdiff/**/__pycache__/
+apdiff/*.egg-info/
+*.pyc

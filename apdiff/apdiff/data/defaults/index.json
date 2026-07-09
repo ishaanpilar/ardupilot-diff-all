@@ -1,0 +1,34 @@
+[
+  {
+    "vehicle": "Copter",
+    "version": "4.8.0-dev",
+    "file": "Copter_4.8.0-dev.json",
+    "source": "https://autotest.ardupilot.org/ArduCopter-ModeAllowsEntryWhenNoPilotInput-00000417.BIN",
+    "generated_at": "2026-07-09T15:54:54Z",
+    "param_count": 1435
+  },
+  {
+    "vehicle": "Plane",
+    "version": "4.8.0-dev",
+    "file": "Plane_4.8.0-dev.json",
+    "source": "https://autotest.ardupilot.org/ArduPlane-Replay-00000102.BIN",
+    "generated_at": "2026-07-09T15:54:54Z",
+    "param_count": 1439
+  },
+  {
+    "vehicle": "Rover",
+    "version": "4.8.0-dev",
+    "file": "Rover_4.8.0-dev.json",
+    "source": "https://autotest.ardupilot.org/Rover-Scripting-00000001.BIN",
+    "generated_at": "2026-07-09T15:54:54Z",
+    "param_count": 1270
+  },
+  {
+    "vehicle": "Sub",
+    "version": "4.8.0-dev",
+    "file": "Sub_4.8.0-dev.json",
+    "source": "https://autotest.ardupilot.org/ArduSub-TestLogDownloadMAVProxyNetwork-00000036.BIN",
+    "generated_at": "2026-07-09T15:49:42Z",
+    "param_count": 1414
+  }
+]
